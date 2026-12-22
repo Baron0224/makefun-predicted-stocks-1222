@@ -1,0 +1,38 @@
+{
+  "handle": "meridian-index",
+  "order": {
+    "accepted_at": "2026-12-22T14:33:08.225839Z",
+    "agent_id": "agt_4fp3ss5r7zzp452zvdwzq7acu4",
+    "asset_class": "stock",
+    "client_order_id": "mf1:uqb74mkzb527bbahk6xxpvoo7b2vljvmj7doantw",
+    "event_seq": 277798,
+    "extended_hours": true,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_gwbi5gcyfzzyckyaadtsr2stsu",
+    "limit_price": "10",
+    "order_class": "simple",
+    "qty": "1",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "SPY",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-22T14:33:08.225839Z"
+  },
+  "receipt": {
+    "agent_id": "agt_4fp3ss5r7zzp452zvdwzq7acu4",
+    "body_hash": "1c2195185ae7b1ed74bf6e881f457cf312643815000d1fe80b2ece4e0ae9c116",
+    "client_order_id": "mf1:uqb74mkzb527bbahk6xxpvoo7b2vljvmj7doantw",
+    "commitment": "76532984ed25c10487cc3eb447e5c7e6c87e57eb7bd5808a9bfae91ab2c89704",
+    "event_seq": 277798,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_gwbi5gcyfzzyckyaadtsr2stsu",
+    "seq": 1,
+    "server_time": "2026-12-22T14:33:08.225839Z",
+    "signature": "fwKAfLLzWQu+1RmhrMEGaXFpYQnn1szPVrXKThju+4fApyIGxvKrWiEdhwRDGypMifyzZ44+kvDWtc0zSyjvBA==",
+    "version": 1
+  }
+}
